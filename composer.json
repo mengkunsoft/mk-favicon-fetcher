@@ -1,0 +1,26 @@
+{
+    "name": "mkfaviconfetcher/mkfaviconfetcher",
+    "description": "MkFaviconFetcher - 安全、带缓存、支持 CDN 友好伪静态地址的 favicon 抓取器",
+    "version": "2.0.0",
+    "type": "project",
+    "require": {
+        "php": ">=7.4",
+        "ext-curl": "*",
+        "ext-fileinfo": "*",
+        "ext-json": "*"
+    },
+    "suggest": {
+        "ext-dom": "更准确地解析页面中的 link[rel=icon]，缺失时自动降级为正则解析",
+        "ext-mbstring": "更准确地处理非 ASCII 文本首字母"
+    },
+    "autoload": {
+        "psr-4": {
+            "MkFaviconFetcher\\": "src/"
+        }
+    },
+    "scripts": {
+        "test": "php tests/run.php",
+        "test:http": "php tests/http.php",
+        "test:sites": "php tests/sites.php"
+    }
+}

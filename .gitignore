@@ -1,0 +1,17 @@
+# 运行时缓存（保留 cache/.htaccess 用于禁止 Web 直接访问）
+/cache/*
+!/cache/.htaccess
+
+# Composer 依赖目录（本项目无需执行 composer install）
+/vendor/
+
+# 测试导出的报告
+/report.json
+
+# 编辑器与操作系统生成文件
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+.codebuddy/
